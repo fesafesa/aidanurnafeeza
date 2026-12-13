@@ -1,0 +1,9 @@
+body { background: #f7f8fa; color: #172033; }
+.navbar-brand { letter-spacing: -.04em; }
+.hero { background: linear-gradient(120deg,#eef4ff,#f8faff 60%,#e9f9f2); border-radius: 1.5rem; }
+.product-card { border: 0; border-radius: 1rem; overflow: hidden; transition: transform .18s, box-shadow .18s; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 1rem 2rem #17203312 !important; }
+.product-image { height: 230px; width: 100%; object-fit: cover; background: #eef1f5; }
+.thumb-image { width: 72px; height: 72px; object-fit: cover; border-radius: .75rem; background:#eef1f5; }
+.page-wrap { max-width: 1120px; }
+@media print { .no-print, nav, footer { display:none !important; } body { background:#fff; } .card { box-shadow:none !important; } }
